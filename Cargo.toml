@@ -1,0 +1,11 @@
+[package]
+name = "tonnetz-cgcnn"
+version = "0.1.0"
+edition = "2021"
+description = "Harmonic-Tonnetz CGCNN surrogate: pure-std Rust crystal property predictor (formation energy & band gap)"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
